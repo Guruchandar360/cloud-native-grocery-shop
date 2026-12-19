@@ -9,7 +9,7 @@ The backend of an online grocery shop. Customers browse products, place orders a
 
 ## Built by
 
-Your Name, with [Grads Foundry](https://gradsfoundry.io)
+Guruchandar K R, with [Grads Foundry](https://gradsfoundry.io)
 
 ## Built with
 
